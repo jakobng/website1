@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-07T03:43:11+00:00",
+  "generated_at": "2026-12-14T10:07:06+00:00",
   "packs": [
     {
       "city": "tokyo",
       "name": "Tokyo Mini-Theater",
       "page": "https://cinematokyo.com/",
-      "upcoming_showtimes": 2573,
-      "cinemas": 54,
-      "date_range": "2026-12-07 to 2027-01-10",
+      "upcoming_showtimes": 2271,
+      "cinemas": 53,
+      "date_range": "2026-12-14 to 2027-01-11",
       "top_films": [
         "VIVANT",
+        "The Apothecary Diaries: The Late Lady's Treasure",
+        "The World of Love",
         "Silent Friends",
-        "Mother Father Sister Brother Frank",
-        "Se7en",
-        "Ame no etranger"
+        "Mother Father Sister Brother Frank"
       ],
       "copy": {
-        "en": "Tokyo Mini-Theater now has 2573 upcoming showtimes across 54 venues. Search by film, date, cinema, region, or what is closest to you: https://cinematokyo.com/",
-        "ja": "東京ミニシアター上映情報を更新しました。現在 54 館、2573 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://cinematokyo.com/"
+        "en": "Tokyo Mini-Theater now has 2271 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://cinematokyo.com/",
+        "ja": "東京ミニシアター上映情報を更新しました。現在 53 館、2271 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://cinematokyo.com/"
       }
     },
     {
       "city": "london",
       "name": "London Independent Cinema",
       "page": "https://www.leonelki.com/london-cinemas.html",
-      "upcoming_showtimes": 4678,
+      "upcoming_showtimes": 4905,
       "cinemas": 53,
-      "date_range": "2026-12-07 to 2027-11-10",
+      "date_range": "2026-12-14 to 2027-11-10",
       "top_films": [
         "Avengers: Doomsday",
         "Dune: Part Three",
         "You Can See Everything",
         "The Hunger Games: Sunrise on the Reaping",
-        "Focker In-Law"
+        "La Bola Negra"
       ],
       "copy": {
-        "en": "London Independent Cinema now has 4678 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/london-cinemas.html",
-        "ja": "ロンドンのインディペンデント映画館上映情報を更新しました。現在 53 館、4678 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/london-cinemas.html"
+        "en": "London Independent Cinema now has 4905 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/london-cinemas.html",
+        "ja": "ロンドンのインディペンデント映画館上映情報を更新しました。現在 53 館、4905 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/london-cinemas.html"
       }
     },
     {
       "city": "manchester",
       "name": "Manchester Cinema",
       "page": "https://www.leonelki.com/manchester-cinemas.html",
-      "upcoming_showtimes": 174,
+      "upcoming_showtimes": 197,
       "cinemas": 4,
-      "date_range": "2026-12-07 to 2026-12-20",
+      "date_range": "2026-12-14 to 2026-12-27",
       "top_films": [
         "Avengers: Doomsday",
+        "Dune: Part Three",
         "I See Buildings Fall Like Lightning",
-        "You Can See Everything",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Focker In-Law"
+        "Ebenezer (2026)",
+        "Ebenezer"
       ],
       "copy": {
-        "en": "Manchester Cinema now has 174 upcoming showtimes across 4 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/manchester-cinemas.html",
-        "ja": "マンチェスター映画館上映情報を更新しました。現在 4 館、174 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/manchester-cinemas.html"
+        "en": "Manchester Cinema now has 197 upcoming showtimes across 4 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/manchester-cinemas.html",
+        "ja": "マンチェスター映画館上映情報を更新しました。現在 4 館、197 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/manchester-cinemas.html"
       }
     },
     {
       "city": "taipei",
       "name": "Taipei Independent Cinema",
       "page": "https://www.leonelki.com/taipei-cinemas.html",
-      "upcoming_showtimes": 207,
+      "upcoming_showtimes": 187,
       "cinemas": 7,
-      "date_range": "2026-12-07 to 2026-12-31",
+      "date_range": "2026-12-14 to 2026-12-31",
       "top_films": [
+        "Goodbye South, Goodbye",
         "Nagi Notes",
         "You Can See Everything",
-        "Beyond the Smiles: Yani Tseng",
-        "Spirited Away",
-        "Will You Still Be My Friend"
+        "Swallowtail Butterfly",
+        "White Blast"
       ],
       "copy": {
-        "en": "Taipei Independent Cinema now has 207 upcoming showtimes across 7 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/taipei-cinemas.html",
-        "ja": "台北インディペンデント映画上映情報を更新しました。現在 7 館、207 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/taipei-cinemas.html"
+        "en": "Taipei Independent Cinema now has 187 upcoming showtimes across 7 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/taipei-cinemas.html",
+        "ja": "台北インディペンデント映画上映情報を更新しました。現在 7 館、187 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/taipei-cinemas.html"
       }
     }
   ]
