@@ -28,19 +28,99 @@
 
   if (!data) return;
 
-  var isJp = location.pathname.startsWith("/jp/");
-  var jpTitlesById = {
-    mouthful: "川をひとくち",
-    sik: "コンゴの宇宙飛行士",
-    mulika: "ムリカ",
-    sij: "日曜日の日本",
-    broadlistening: "ブロード・リスニング",
-    arakawacats: "荒川の猫たち"
+  var isJp =
+    location.pathname === "/jp" ||
+    location.pathname.startsWith("/jp/") ||
+    document.documentElement.lang === "ja";
+
+  var jpProjectsById = {
+    mouthful: {
+      title: "川の声を聴く",
+      status: "開発中",
+      role: "監督",
+      runtime: "未定",
+      summary: "AIが川の声を可視化する新しい手段を与える一方で、その巨大なインフラは、私たちが耳を傾けようとする同じ川そのものを脅かしている。"
+    },
+    sik: {
+      title: "スペースマン・イン・コンゴ",
+      status: "制作中",
+      role: "プロデューサー",
+      runtime: "90分",
+      summary: "若きロケット技術者2人が、コンゴ初の宇宙計画の実現に挑む。"
+    },
+    mulika: {
+      title: "ムリカ",
+      status: "アーカイブ",
+      role: "監督",
+      runtime: "14分",
+      summary: "火山ニイラゴンゴの火口に墜落した宇宙船の残骸から、ひとりの「アフロノート」が現れる。"
+    },
+    sij: {
+      title: "サンデー・イン・ジャパン",
+      status: "制作中",
+      role: "監督",
+      runtime: "85分",
+      summary: "「ウガンダのジャッキー・チェン」サンデーが、東京で難民申請者として生きる自身の経験をもとにアクションシーンを生み出していく。"
+    },
+    broadlistening: {
+      title: "ブロード・リスニング",
+      status: "ドキュメンタリー",
+      role: "監督",
+      runtime: "35分",
+      summary: "SF作家からAIエンジニアへと転じた人物が日本の政界へ挑み、オープンソース技術でデジタルツールが民主主義を損なうのではなく深められるのかを問う。"
+    },
+    arakawacats: {
+      title: "荒川キャッツ",
+      status: "完成",
+      role: "監督",
+      runtime: "12分",
+      summary: "東京・荒川の河川敷で、ささやかな救済を探す。"
+    }
   };
 
-  function projectTitle(project) {
-    if (!isJp) return project.title;
-    return jpTitlesById[project.id] || project.title;
+  var jpStatusFallback = {
+    "Development": "開発中",
+    "In Development": "開発中",
+    "In Production": "制作中",
+    "Completed": "完成",
+    "Archive": "アーカイブ",
+    "Documentary": "ドキュメンタリー"
+  };
+
+  var jpRoleFallback = {
+    "Director": "監督",
+    "Producer": "プロデューサー",
+    "Director, Producer": "監督・プロデューサー"
+  };
+
+  function translateRuntime(runtime) {
+    if (!runtime) return "";
+    if (runtime === "TBA") return "未定";
+    return runtime.replace(/\s*mins?\b/i, "分");
+  }
+
+  function localizedProject(project) {
+    if (!isJp) return project;
+    var jp = jpProjectsById[project.id] || {};
+    return {
+      title: jp.title || project.title,
+      year: project.year,
+      status: jp.status || jpStatusFallback[project.status] || project.status,
+      role: jp.role || jpRoleFallback[project.role] || project.role,
+      runtime: jp.runtime || translateRuntime(project.runtime),
+      summary: jp.summary || project.summary || ""
+    };
+  }
+
+  function projectHref(project) {
+    if (!isJp) return project.url;
+    return "/jp/" + project.url.replace(/^\/+/, "");
+  }
+
+  function resolveAssetPath(assetPath) {
+    if (!assetPath) return "";
+    if (/^(https?:)?\//.test(assetPath)) return assetPath;
+    return isJp ? "../" + assetPath : assetPath;
   }
 
   var isSmall = window.matchMedia("(max-width: 768px)").matches;
@@ -133,12 +213,16 @@
     lastPointer.y = event.clientY;
   }, true);
 
-  if (image && data.world_image) image.src = data.world_image;
+  if (image && data.world_image) image.src = resolveAssetPath(data.world_image);
 
   data.projects.forEach(function (project) {
+    var display = localizedProject(project);
+    var href = projectHref(project);
+    var metaText = [display.year, display.status, display.role, display.runtime].filter(Boolean).join(" / ");
+
     var hotspot = document.createElement("a");
     hotspot.className = "hotspot-v4";
-    hotspot.href = project.url;
+    hotspot.href = href;
     hotspot.style.left = pct(project.x_pct);
     hotspot.style.top = pct(project.y_pct);
     hotspot.style.width = pct(project.width_pct);
@@ -149,15 +233,15 @@
 
     var title = document.createElement("span");
     title.className = "hotspot-title";
-    title.textContent = projectTitle(project);
+    title.textContent = display.title;
 
     var meta = document.createElement("span");
     meta.className = "hotspot-meta";
-    meta.textContent = [project.year, project.status, project.role, project.runtime].filter(Boolean).join(" / ");
+    meta.textContent = metaText;
 
     var summary = document.createElement("span");
     summary.className = "hotspot-summary";
-    summary.textContent = project.summary || "";
+    summary.textContent = display.summary || "";
 
     label.appendChild(title);
     label.appendChild(meta);
@@ -187,20 +271,20 @@
     
     var content = document.createElement("a");
     content.className = "callout-content";
-    content.href = project.url;
-    content.setAttribute("aria-label", projectTitle(project));
+    content.href = href;
+    content.setAttribute("aria-label", display.title);
 
     var text = document.createElement("span");
     text.className = "callout-text";
-    text.textContent = projectTitle(project);
+    text.textContent = display.title;
 
     var calloutMeta = document.createElement("span");
     calloutMeta.className = "callout-meta";
-    calloutMeta.textContent = [project.year, project.status, project.role, project.runtime].filter(Boolean).join(" / ");
+    calloutMeta.textContent = metaText;
 
     var calloutSummary = document.createElement("span");
     calloutSummary.className = "callout-summary";
-    calloutSummary.textContent = project.summary || "";
+    calloutSummary.textContent = display.summary || "";
 
     var calloutDetails = document.createElement("span");
     calloutDetails.className = "callout-details";

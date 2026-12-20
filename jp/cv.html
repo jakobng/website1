@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../catalogue.css">
-  <script defer src="/analytics.js?v=1"></script>
+  <script defer src="/analytics.js?v=2"></script>
 </head>
 <body class="catalogue-page">
   <header class="cat-topbar">
@@ -17,7 +17,7 @@
       <a href="/jp/films.html">作品</a>
       <a href="/jp/other-projects.html">その他のプロジェクト</a>
       <a href="/jp/cv.html" class="active">経歴</a>
-      <a href="/cv.html" aria-label="言語を切り替え">EN</a>
+      <a href="/cv.html" data-lang-toggle data-lang-file="cv.html" aria-label="言語を切り替え">EN</a>
     </nav>
   </header>
 
@@ -41,7 +41,7 @@
             <div class="cat-content">
               <span class="cat-title">インディペンデント・キュレーター／プログラマー</span>
               <span class="cat-meta">東京 / 2023 – 2024</span>
-              <span class="cat-description">Image Forum Festival「Gathering Clouds」のキュレーションを担当。Datsuijo collective メンバー。</span>
+              <span class="cat-description">イメージフォーラム・フェスティバル「Gathering Clouds」のキュレーションを担当。Datsuijoコレクティブ・メンバー。</span>
             </div>
           </div>
           <div class="cat-item">
@@ -72,7 +72,7 @@
           <a class="cat-item cat-item-link" href="https://intellectdiscover.com/content/journals/10.1386/fm_00178_1" target="_blank" rel="noopener noreferrer">
             <div class="cat-content">
               <span class="cat-title">Film Matters</span>
-              <span class="cat-meta">2021年12月 / Vol 12, Issue 3</span>
+              <span class="cat-meta">2021年12月 / 第12巻第3号</span>
               <span class="cat-description">「Makavejev’s “Neo-documentarism”」：ドキュメンタリー表現におけるシュルレアリスム技法を論じたエッセイ。</span>
             </div>
           </a>
@@ -86,14 +86,14 @@
             <div class="cat-content">
               <span class="cat-title">Funding the Commons</span>
               <span class="cat-meta">東京 / 2024年7月</span>
-              <span class="cat-description">撮影・インタビューを担当。インタビュー対象にはAudrey Tangを含む。<a href="https://www.youtube.com/watch?v=NrFPfIaIHO8&t=87s" target="_blank" rel="noopener noreferrer" style="color: inherit;">Sample</a>。</span>
+              <span class="cat-description">撮影・インタビューを担当。インタビュー対象にはオードリー・タンを含む。<a href="https://www.youtube.com/watch?v=NrFPfIaIHO8&t=87s" target="_blank" rel="noopener noreferrer" style="color: inherit;">サンプル</a>。</span>
             </div>
           </div>
           <div class="cat-item">
             <div class="cat-content">
               <span class="cat-title">UNICEF</span>
-              <span class="cat-meta">ゴマ（DRC）/ 2021 – 2022</span>
-              <span class="cat-description">制作コンテンツはCNN、BBC News、Al Jazeeraで掲載。<a href="https://drive.google.com/file/d/1jR76nBnXPFjh7AcpjvRiPCSDeifrGDvI/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color: inherit;">Sample</a>。</span>
+              <span class="cat-meta">ゴマ（コンゴ民主共和国）/ 2021 – 2022</span>
+              <span class="cat-description">制作コンテンツはCNN、BBC News、Al Jazeeraで掲載。<a href="https://drive.google.com/file/d/1jR76nBnXPFjh7AcpjvRiPCSDeifrGDvI/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color: inherit;">サンプル</a>。</span>
             </div>
           </div>
           <div class="cat-item">
@@ -109,20 +109,20 @@
         <div class="cat-list">
           <div class="cat-item">
             <div class="cat-content">
-              <span class="cat-title">University of Newcastle</span>
+              <span class="cat-title">ニューカッスル大学</span>
               <span class="cat-meta">英文学学士（首席）/ 2016 – 2020</span>
             </div>
           </div>
           <div class="cat-item">
             <div class="cat-content">
-              <span class="cat-title">Sophia University (Tokyo)</span>
+              <span class="cat-title">上智大学（東京）</span>
               <span class="cat-meta">教養学部 / 2019</span>
             </div>
           </div>
           <div class="cat-item">
             <div class="cat-content">
               <span class="cat-title">技術スキル</span>
-              <span class="cat-description">Davinci Resolve、Premiere Pro、Audition。カメラオペレーション（Sony FX3/FX6、Canon C300）。</span>
+              <span class="cat-description">DaVinci Resolve、Premiere Pro、Audition。カメラオペレーション（Sony FX3/FX6、Canon C300）。</span>
             </div>
           </div>
           <div class="cat-item">
@@ -135,8 +135,8 @@
             <div class="cat-content">
               <span class="cat-title">連絡先</span>
               <span class="cat-description">
-                Email: <a href="mailto:hello@leonelki.com" style="color: inherit;">hello@leonelki.com</a><br>
-                拠点： Merseyside, UK / Tokyo, JP
+                メール：<a href="mailto:hello@leonelki.com" style="color: inherit;">hello@leonelki.com</a><br>
+                拠点：英国マージーサイド / 東京
               </span>
             </div>
           </div>
@@ -144,7 +144,7 @@
       </article>
     </section>
   </main>
-  <script src="../lang-toggle-global.js"></script>
+  <script src="../lang-toggle-global.js?v=1.2"></script>
 </body>
 </html>
 

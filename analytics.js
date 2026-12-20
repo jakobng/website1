@@ -4,7 +4,10 @@
   const measurementId = 'G-7FMXD7RCJZ';
   const preferenceKey = 'leonelki-analytics-consent';
   const production = ['leonelki.com', 'www.leonelki.com'].includes(location.hostname);
-  const japanese = document.documentElement.lang === 'ja';
+  const japanese =
+    document.documentElement.lang === 'ja' ||
+    location.pathname === '/jp' ||
+    location.pathname.startsWith('/jp/');
   const readPreference = () => {
     try { return localStorage.getItem(preferenceKey); } catch { return null; }
   };
@@ -67,7 +70,7 @@
     banner.id = 'analytics-choice';
     banner.setAttribute('aria-label', japanese ? 'アクセス解析の設定' : 'Visitor analytics');
     banner.innerHTML = japanese
-      ? '<p>Google アナリティクスを使ったアクセス解析を許可しますか？許可した場合のみ Cookie を使用して、閲覧されたページや訪問元を集計します。<a href="/privacy.html">プライバシーポリシー（英語）</a></p><div class="analytics-actions"><button type="button" data-analytics-accept>許可する</button><button type="button" data-analytics-decline>許可しない</button></div>'
+      ? '<p>Google アナリティクスを使ったアクセス解析を許可しますか？許可した場合のみ Cookie を使用して、閲覧されたページや訪問元を集計します。<a href="/jp/privacy.html">プライバシーポリシー</a></p><div class="analytics-actions"><button type="button" data-analytics-accept>許可する</button><button type="button" data-analytics-decline>許可しない</button></div>'
       : '<p>Allow visitor analytics? I use Google Analytics cookies to understand which pages people visit and how they find the site. <a href="/privacy.html">Privacy policy</a></p><div class="analytics-actions"><button type="button" data-analytics-accept>Accept</button><button type="button" data-analytics-decline>Decline</button></div>';
     banner.querySelector('[data-analytics-accept]').addEventListener('click', () => {
       savePreference('accepted');
