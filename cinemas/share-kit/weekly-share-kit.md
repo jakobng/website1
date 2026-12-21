@@ -1,59 +1,59 @@
 # Weekly Cinema Share Kit
 
-Generated: 2026-12-14T10:07:06+00:00
+Generated: 2026-12-21T01:28:14+00:00
 
 ## Tokyo Mini-Theater
 
 - Page: https://cinematokyo.com/
-- Upcoming showtimes: 2271
-- Cinemas/venues: 53
-- Date range: 2026-12-14 to 2027-01-11
-- Top films: VIVANT, The Apothecary Diaries: The Late Lady's Treasure, The World of Love, Silent Friends, Mother Father Sister Brother Frank
+- Upcoming showtimes: 2388
+- Cinemas/venues: 52
+- Date range: 2026-12-21 to 2027-10-11
+- Top films: VIVANT, The World of Love, The Apothecary Diaries: The Late Lady's Treasure, Mother Father Sister Brother Frank, Silent Friends
 
 English:
-Tokyo Mini-Theater now has 2271 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://cinematokyo.com/
+Tokyo Mini-Theater now has 2388 upcoming showtimes across 52 venues. Search by film, date, cinema, region, or what is closest to you: https://cinematokyo.com/
 
 Japanese:
-東京ミニシアター上映情報を更新しました。現在 53 館、2271 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://cinematokyo.com/
+東京ミニシアター上映情報を更新しました。現在 52 館、2388 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://cinematokyo.com/
 
 ## London Independent Cinema
 
 - Page: https://www.leonelki.com/london-cinemas.html
-- Upcoming showtimes: 4905
+- Upcoming showtimes: 4446
 - Cinemas/venues: 53
-- Date range: 2026-12-14 to 2027-11-10
-- Top films: Avengers: Doomsday, Dune: Part Three, You Can See Everything, The Hunger Games: Sunrise on the Reaping, La Bola Negra
+- Date range: 2026-12-21 to 2027-11-10
+- Top films: Dune: Part Three, Avengers: Doomsday, Jumanji: Open World, You Can See Everything, Werwulf
 
 English:
-London Independent Cinema now has 4905 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/london-cinemas.html
+London Independent Cinema now has 4446 upcoming showtimes across 53 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/london-cinemas.html
 
 Japanese:
-ロンドンのインディペンデント映画館上映情報を更新しました。現在 53 館、4905 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/london-cinemas.html
+ロンドンのインディペンデント映画館上映情報を更新しました。現在 53 館、4446 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/london-cinemas.html
 
 ## Manchester Cinema
 
 - Page: https://www.leonelki.com/manchester-cinemas.html
-- Upcoming showtimes: 197
+- Upcoming showtimes: 160
 - Cinemas/venues: 4
-- Date range: 2026-12-14 to 2026-12-27
-- Top films: Avengers: Doomsday, Dune: Part Three, I See Buildings Fall Like Lightning, Ebenezer (2026), Ebenezer
+- Date range: 2026-12-21 to 2027-01-03
+- Top films: Dune: Part Three, Avengers: Doomsday, Ebenezer (2026), Jumanji: Open World, I See Buildings Fall Like Lightning
 
 English:
-Manchester Cinema now has 197 upcoming showtimes across 4 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/manchester-cinemas.html
+Manchester Cinema now has 160 upcoming showtimes across 4 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/manchester-cinemas.html
 
 Japanese:
-マンチェスター映画館上映情報を更新しました。現在 4 館、197 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/manchester-cinemas.html
+マンチェスター映画館上映情報を更新しました。現在 4 館、160 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/manchester-cinemas.html
 
 ## Taipei Independent Cinema
 
 - Page: https://www.leonelki.com/taipei-cinemas.html
-- Upcoming showtimes: 187
+- Upcoming showtimes: 203
 - Cinemas/venues: 7
-- Date range: 2026-12-14 to 2026-12-31
-- Top films: Goodbye South, Goodbye, Nagi Notes, You Can See Everything, Swallowtail Butterfly, White Blast
+- Date range: 2026-12-21 to 2027-02-28
+- Top films: Ah girl, Wicker, Goodbye South, Goodbye, Swallowtail Butterfly, Ah Girl
 
 English:
-Taipei Independent Cinema now has 187 upcoming showtimes across 7 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/taipei-cinemas.html
+Taipei Independent Cinema now has 203 upcoming showtimes across 7 venues. Search by film, date, cinema, region, or what is closest to you: https://www.leonelki.com/taipei-cinemas.html
 
 Japanese:
-台北インディペンデント映画上映情報を更新しました。現在 7 館、187 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/taipei-cinemas.html
+台北インディペンデント映画上映情報を更新しました。現在 7 館、203 件の上映を検索できます。作品名・日付・地域・現在地から探せます: https://www.leonelki.com/taipei-cinemas.html
